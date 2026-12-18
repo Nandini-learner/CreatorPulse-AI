@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Editor files
+.vscode/
+
+# Logs
+*.log
+
+# Database files
+*.db
+*.sqlite3
+
+# Temporary files
+.DS_Store
+Thumbs.db
